@@ -1,0 +1,1 @@
+SELECT packaging.name FROM packaging JOIN packaging_relations ON packaging.id = packaging_relations.packaging_id GROUP BY packaging.name HAVING SUM(packaging_relations.qty) > 500;

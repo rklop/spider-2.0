@@ -1,0 +1,202 @@
+constructor_name,year,combined_points
+Ferrari,1958,110.0
+Vanwall,1958,91.0
+Vanwall,1958,82.0
+Cooper-Climax,1959,87.0
+Cooper-Climax,1959,72.0
+Cooper-Climax,1959,71.0
+Cooper-Climax,1960,101.0
+Cooper-Climax,1960,95.0
+Cooper-Climax,1960,68.0
+Ferrari,1961,105.0
+Ferrari,1961,100.0
+Ferrari,1961,83.0
+BRM,1962,108.0
+Cooper-Climax,1962,69.0
+Lotus-Climax,1962,68.0
+Lotus-Climax,1963,147.0
+BRM,1963,79.0
+Lotus-Climax,1963,75.0
+BRM,1964,92.0
+Ferrari,1964,89.0
+BRM,1964,74.0
+Lotus-Climax,1965,112.0
+BRM,1965,108.0
+BRM,1965,95.0
+Brabham-Repco,1966,100.0
+Brabham-Repco,1966,73.0
+Cooper-Maserati,1966,59.0
+Brabham-Repco,1967,118.0
+Brabham-Repco,1967,115.0
+Lotus-Ford,1967,85.0
+Lotus-Ford,1968,110.0
+Matra-Ford,1968,81.0
+McLaren-Ford,1968,80.0
+Matra-Ford,1969,129.0
+Brabham-Ford,1969,88.0
+Matra-Ford,1969,87.0
+Team Lotus,1970,107.0
+Ferrari,1970,101.0
+Ferrari,1970,94.0
+Tyrrell,1971,135.0
+Tyrrell,1971,99.0
+Tyrrell,1971,73.0
+Team Lotus,1972,122.0
+Tyrrell,1972,96.0
+McLaren,1972,92.0
+Tyrrell,1973,157.0
+Team Lotus,1973,151.0
+Team Lotus,1973,148.0
+McLaren,1974,130.0
+Ferrari,1974,117.0
+Ferrari,1974,103.0
+Ferrari,1975,137.0
+McLaren,1975,98.0
+Ferrari,1975,97.5
+Ferrari,1976,151.0
+McLaren,1976,144.0
+Tyrrell,1976,120.0
+Ferrari,1977,169.0
+Ferrari,1977,139.0
+Wolf,1977,110.0
+Team Lotus,1978,150.0
+Team Lotus,1978,137.0
+Ferrari,1978,106.0
+Ferrari,1979,173.0
+Ferrari,1979,166.0
+Williams,1979,118.0
+Williams,1980,191.0
+Williams,1980,169.0
+Williams,1980,120.0
+Williams,1981,144.0
+Williams,1981,141.0
+Brabham,1981,111.0
+Ferrari,1982,113.0
+McLaren,1982,108.0
+Williams,1982,102.0
+Ferrari,1983,138.0
+Renault,1983,136.0
+Brabham,1983,131.0
+McLaren,1984,215.5
+McLaren,1984,215.0
+Ferrari,1984,88.0
+McLaren,1985,166.0
+Ferrari,1985,135.0
+Williams,1985,111.0
+Williams,1986,213.0
+Williams,1986,210.0
+McLaren,1986,170.0
+Williams,1987,213.0
+Williams,1987,198.0
+Williams,1987,137.0
+McLaren,1988,304.0
+McLaren,1988,293.0
+Ferrari,1988,106.0
+McLaren,1989,222.0
+McLaren,1989,201.0
+Williams,1989,117.0
+McLaren,1990,199.0
+Ferrari,1990,183.0
+McLaren,1990,164.0
+McLaren,1991,235.0
+Williams,1991,197.0
+McLaren,1991,182.0
+Williams,1992,272.0
+Williams,1992,220.0
+McLaren,1992,149.0
+Williams,1993,267.0
+Williams,1993,237.0
+McLaren,1993,157.0
+Williams,1994,209.0
+Benetton,1994,195.0
+Williams,1994,132.0
+Benetton,1995,249.0
+Benetton,1995,192.0
+Williams,1995,187.0
+Williams,1996,272.0
+Williams,1996,253.0
+Ferrari,1996,129.0
+Williams,1997,204.0
+Ferrari,1997,180.0
+Williams,1997,165.0
+McLaren,1998,256.0
+Ferrari,1998,219.0
+McLaren,1998,212.0
+Ferrari,1999,202.0
+McLaren,1999,200.0
+McLaren,1999,172.0
+Ferrari,2000,278.0
+McLaren,2000,251.0
+McLaren,2000,235.0
+Ferrari,2001,302.0
+Ferrari,2001,235.0
+McLaren,2001,167.0
+Ferrari,2002,365.0
+Ferrari,2002,298.0
+Williams,2002,142.0
+Ferrari,2003,251.0
+McLaren,2003,233.0
+Williams,2003,226.0
+Ferrari,2004,410.0
+Ferrari,2004,376.0
+BAR,2004,204.0
+Renault,2005,324.0
+McLaren,2005,294.0
+Renault,2005,249.0
+Renault,2006,340.0
+Ferrari,2006,322.0
+Ferrari,2006,281.0
+McLaren,2007,327.0
+McLaren,2007,327.0
+Ferrari,2007,314.0
+Ferrari,2008,269.0
+McLaren,2008,249.0
+Ferrari,2008,247.0
+Brawn,2009,267.0
+Brawn,2009,249.0
+Red Bull,2009,237.5
+Red Bull,2010,754.0
+Red Bull,2010,740.0
+McLaren,2010,694.0
+Red Bull,2011,1042.0
+Red Bull,2011,908.0
+McLaren,2011,767.0
+Red Bull,2012,741.0
+Ferrari,2012,678.0
+Red Bull,2012,639.0
+Red Bull,2013,993.0
+Red Bull,2013,795.0
+Ferrari,2013,596.0
+Mercedes,2014,1085.0
+Mercedes,2014,1018.0
+Red Bull,2014,643.0
+Mercedes,2015,1084.0
+Mercedes,2015,1025.0
+Ferrari,2015,706.0
+Mercedes,2016,1150.0
+Mercedes,2016,1145.0
+Red Bull,2016,724.0
+Mercedes,2017,1031.0
+Mercedes,2017,973.0
+Ferrari,2017,839.0
+Mercedes,2018,1063.0
+Mercedes,2018,902.0
+Ferrari,2018,891.0
+Mercedes,2019,1152.0
+Mercedes,2019,1065.0
+Ferrari,2019,768.0
+Mercedes,2020,920.0
+Mercedes,2020,796.0
+Mercedes,2020,576.0
+Mercedes,2021,999.0
+Red Bull,2021,974.0
+Mercedes,2021,832.5
+Red Bull,2022,1192.0
+Red Bull,2022,1050.0
+Ferrari,2022,845.0
+Red Bull,2023,1390.0
+Red Bull,2023,1120.0
+Mercedes,2023,626.0
+Red Bull,2024,604.0
+Red Bull,2024,478.0
+McLaren,2024,457.0

@@ -1,0 +1,1 @@
+SELECT fLOOR((julianday('now') - julianday(t.term_start)) / 365) AS years_of_service, COUNT(*) AS number_of_legislators FROM legislators l JOIN legislators_terms t ON l.id_bioguide = t.id_bioguide WHERE l.gender = 'M' AND t.state = 'Louisiana' GROUP BY years_of_service HAVING years_of_service BETWEEN 30 AND 50;

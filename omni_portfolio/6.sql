@@ -1,0 +1,1 @@
+SELECT p.name AS product_name, AVG(pl.qty) AS average_quantity_picked FROM picking_line pl INNER JOIN products p ON pl.product_id = p.id WHERE pl.order_id = 421 GROUP BY p.name;

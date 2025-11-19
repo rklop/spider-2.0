@@ -1,0 +1,1 @@
+WITH PackagingTotalQuantities AS ( SELECT packaging_id, SUM(qty) AS total_qty FROM packaging_relations GROUP BY packaging_id ) SELECT AVG(total_qty) AS average_total_quantity FROM PackagingTotalQuantities;

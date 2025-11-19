@@ -1,0 +1,1 @@
+SELECT T1.StyleName, SUM(CASE WHEN T2.PreferenceSeq = 1 THEN 1 ELSE 0 END) AS Prefer_1st, SUM(CASE WHEN T2.PreferenceSeq = 2 THEN 1 ELSE 0 END) AS Prefer_2nd, SUM(CASE WHEN T2.PreferenceSeq = 3 THEN 1 ELSE 0 END) AS Prefer_3rd FROM Musical_Styles AS T1 INNER JOIN Musical_Preferences AS T2 ON T1.StyleID = T2.StyleID GROUP BY T1.StyleName;

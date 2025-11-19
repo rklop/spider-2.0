@@ -1,0 +1,1 @@
+SELECT lt.state, COUNT(DISTINCT l.id_bioguide) AS female_count FROM legislators_terms AS lt JOIN legislators AS l ON l.id_bioguide = lt.id_bioguide WHERE UPPER(l.gender) = 'F' AND substr(lt.term_end, 6, 5) = '12-31' GROUP BY lt.state ORDER BY female_count DESC, lt.state ASC LIMIT 1;

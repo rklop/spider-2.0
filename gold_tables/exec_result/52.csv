@@ -1,0 +1,2 @@
+AVG(years_full + months_remainder/12.0 + days_remainder/365.0)
+4.824315362266047

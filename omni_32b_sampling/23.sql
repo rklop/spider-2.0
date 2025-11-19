@@ -1,0 +1,1 @@
+SELECT t.boroname, COUNT(t.tree_id) AS number_of_trees, AVG(i.Estimate_Mean_income) AS average_income FROM trees t JOIN income_trees i ON t.zipcode = i.zipcode WHERE i.Estimate_Median_income > 0 AND i.Estimate_Mean_income > 0 GROUP BY t.boroname ORDER BY number_of_trees DESC LIMIT 3;

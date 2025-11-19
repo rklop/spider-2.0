@@ -1,0 +1,1 @@
+SELECT COUNT(DISTINCT T1.session) AS unique_sessions FROM form_log AS T1 INNER JOIN form_log AS T2 ON T1.session = T2.session WHERE T1.path = '/regist/input' AND T2.path = '/regist/confirm' AND T1.stamp < T2.stamp;

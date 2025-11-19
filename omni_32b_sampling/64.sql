@@ -1,0 +1,1 @@
+SELECT p.name_given, b.g, b.r, b.h, b.hr FROM player p INNER JOIN batting b ON p.player_id = b.player_id WHERE b.g = (SELECT MAX(g) FROM batting) AND b.r = (SELECT MAX(r) FROM batting) AND b.h = (SELECT MAX(h) FROM batting) AND b.hr = (SELECT MAX(hr) FROM batting);

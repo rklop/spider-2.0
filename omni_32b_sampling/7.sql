@@ -1,0 +1,1 @@
+SELECT CAST(SUM(CASE WHEN health = 'Good' THEN 1 ELSE 0 END) AS FLOAT) * 100 / COUNT(*) as good_health_percentage FROM trees WHERE boroname = 'Bronx';

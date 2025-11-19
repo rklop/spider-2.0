@@ -1,0 +1,1 @@
+WITH store_counts AS ( SELECT store_id, COUNT(*) AS total_orders, SUM(CASE WHEN order_status = 'FINISHED' THEN 1 ELSE 0 END) AS completed_orders FROM orders GROUP BY store_id ), top_store AS ( SELECT store_id, total_orders, completed_orders FROM store_counts ORDER BY total_orders DESC, store_id ASC LIMIT 1 ) SELECT 1.0 * completed_orders / total_orders AS ratio FROM top_store;

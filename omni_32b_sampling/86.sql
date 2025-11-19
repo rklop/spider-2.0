@@ -1,0 +1,1 @@
+SELECT w1.name AS winner_name, w2.name AS loser_name FROM Belts b JOIN Matches m ON b.id = m.title_id JOIN Wrestlers w1 ON m.winner_id = CAST(w1.id AS TEXT) JOIN Wrestlers w2 ON m.loser_id = CAST(w2.id AS TEXT) WHERE b.name = 'NXT' AND m.title_change = 0 ORDER BY m.duration ASC LIMIT 1;

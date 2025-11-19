@@ -1,0 +1,1 @@
+SELECT lt.state AS state, COUNT(*) AS count FROM legislators AS l JOIN legislators_terms AS lt ON l.id_bioguide = lt.id_bioguide WHERE l.gender = 'Female' AND lt.term_end = '2023-12-31' GROUP BY lt.state ORDER BY count DESC LIMIT 1;

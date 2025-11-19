@@ -1,0 +1,1 @@
+SELECT CAST(COUNT(CASE WHEN order_status = 'FINISHED' THEN 1 END) AS REAL) / COUNT(order_id) AS ratio FROM orders WHERE store_id = ( SELECT store_id FROM orders GROUP BY store_id ORDER BY COUNT(*) DESC LIMIT 1 );

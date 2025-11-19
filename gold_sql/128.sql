@@ -1,0 +1,1 @@
+WITH stack_steps AS ( SELECT DISTINCT name, version, step FROM model_score WHERE model = 'Stack' ), counts AS ( SELECT m.L1_model, COUNT(*) AS total_count FROM model m JOIN stack_steps ss ON ss.name = m.name AND ss.version = m.version AND ss.step = m.step GROUP BY m.L1_model ) SELECT L1_model, total_count FROM counts ORDER BY total_count DESC LIMIT 1;

@@ -1,0 +1,1 @@
+SELECT (SUM(CASE WHEN strftime('%Y', t.term_end) - strftime('%Y', t.term_start) >= 20 THEN 1 ELSE 0 END) / COUNT(l.id_bioguide)) * 1000000 AS retention_rate FROM legislators l JOIN legislators_terms t ON l.id_bioguide = t.id_bioguide WHERE t.state = 'CO' AND strftime('%Y', t.term_start) BETWEEN '1917' AND '1999';

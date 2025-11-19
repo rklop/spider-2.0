@@ -1,0 +1,5 @@
+seller_id,distinct_customers,total_profit,distinct_orders,five_star_reviews,metric,rank
+6560211a19b47992c3666cc44a7e94c0,1819,93546.34,1819,1023,Highest Customer Count,1
+4869f7a5dfa277a7dca6462dcf3b52b2,1124,206968.80000000002,1124,683,Highest Profit,1
+6560211a19b47992c3666cc44a7e94c0,1819,93546.34,1819,1023,Highest Distinct Orders,1
+1f50f920176fa81dab994f9023523100,1399,71930.83,1399,1096,Highest 5-Star Ratings,1

@@ -1,0 +1,5 @@
+python evaluate.py --mode sql --result_dir omni_portfolio --gold_dir gold_tables
+python evaluate.py --mode sql --result_dir omni_32b_sampling --gold_dir gold_tables
+
+to add a new folder of sql's just use the sql_generator.py, and then just change result_dir 
+there were slight changes made to evaluate.py, which I marked with comments

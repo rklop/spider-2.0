@@ -1,0 +1,1 @@
+SELECT COUNT(DISTINCT i.`session`) FROM form_log AS i JOIN form_log AS c ON i.`session` = c.`session` WHERE i.action = 'view' AND c.action = 'view' AND i.path = '/regist/input' AND c.path = '/regist/confirm' AND c.stamp > i.stamp;

@@ -1,0 +1,1 @@
+WITH SessionActions AS ( SELECT session, path, stamp, ROW_NUMBER() OVER (PARTITION BY session ORDER BY stamp) AS rn_asc, ROW_NUMBER() OVER (PARTITION BY session ORDER BY stamp DESC) AS rn_desc FROM activity_log ) SELECT path, COUNT(DISTINCT session) AS unique_sessions FROM SessionActions WHERE rn_asc = 1 OR rn_desc = 1 GROUP BY path ORDER BY path;

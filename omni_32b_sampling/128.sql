@@ -1,0 +1,1 @@
+SELECT L1_model, COUNT(*) AS count FROM model WHERE L1_model != 'Stack' GROUP BY L1_model ORDER BY count DESC LIMIT 1;

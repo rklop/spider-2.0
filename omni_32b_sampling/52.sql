@@ -1,0 +1,1 @@
+SELECT AVG( IIF( 12 * (SUBSTR(final_game, 1, 4) - birth_year) + (SUBSTR(final_game, 6, 2) - birth_month) >= 12, 1, IIF( 30 * (SUBSTR(final_game, 6, 2) - birth_month) + (SUBSTR(final_game, 9, 2) - birth_day) > 0, 1, 1 ) ) ) as average_career_span FROM player WHERE final_game IS NOT NULL

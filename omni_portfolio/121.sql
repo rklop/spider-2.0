@@ -1,0 +1,1 @@
+SELECT ms.model, COUNT(CASE WHEN ms.train_score < (SELECT train_score FROM model_score WHERE model = 'Stack' AND name = ms.name AND version = ms.version AND step = ms.step) THEN 1 ELSE NULL END) AS worse_count, COUNT(*) AS total_count FROM model_score ms WHERE ms.model != 'Stack' GROUP BY ms.model HAVING worse_count > total_count;

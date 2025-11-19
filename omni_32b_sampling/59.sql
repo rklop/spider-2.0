@@ -1,0 +1,1 @@
+SELECT m1.year AS start_year, COUNT(m2.MID) AS total_count FROM Movie m1 JOIN Movie m2 ON m1.year <= m2.year AND m2.year < m1.year + 10 GROUP BY m1.year ORDER BY total_count DESC LIMIT 1;
